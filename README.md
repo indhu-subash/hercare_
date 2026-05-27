@@ -56,17 +56,3 @@ Paste `supabase-schema.sql` into your Supabase SQL Editor and run it.
 ```bash
 npm start
 ```
-
----
-
-## 🚀 Deploy to Netlify
-
-```bash
-npm run build
-```
-Then drag the `/build` folder to [netlify.com/drop](https://app.netlify.com/drop)
-
-**Or connect GitHub → Netlify for auto-deploy:**
-- Build command: `npm run build`
-- Publish directory: `build`
-- Add your 3 env vars in Site Settings → Environment Variables
