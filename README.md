@@ -30,29 +30,3 @@ A full-stack React (Create React App) web app with Supabase auth/database and Gr
 
 ---
 
-## ⚡ Setup (3 steps)
-
-### 1. Copy new files into your project
-Replace/add all files from this zip into your existing HerCare project folder.
-
-### 2. Install new dependencies
-```bash
-npm install react-router-dom recharts lucide-react @supabase/supabase-js
-```
-
-### 3. Update your `.env` file
-```env
-REACT_APP_SUPABASE_URL=https://your-project-id.supabase.co
-REACT_APP_SUPABASE_ANON_KEY=your-supabase-anon-key
-REACT_APP_GROQ_API_KEY=your-groq-api-key
-```
-
-> Get Groq API key free at [console.groq.com](https://console.groq.com)
-
-### 4. Run Supabase schema
-Paste `supabase-schema.sql` into your Supabase SQL Editor and run it.
-
-### 5. Start the app
-```bash
-npm start
-```
